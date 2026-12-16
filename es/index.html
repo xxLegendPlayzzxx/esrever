@@ -3,13 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esrever · Dilo, escúchalo al revés, imítalo y escucha tu imitación al derecho.</title>
-<meta name="description" content="Dilo, escúchalo al revés, imítalo y escucha tu imitación al derecho.">
+<title>Reverse Audio Game: Esrever | El reto de cantar al revés</title>
+<meta name="description" content="Juego gratuito de audio al revés para iPhone y iPad: graba una frase, escúchala al revés, imítala y oye tu imitación al derecho. Sin anuncios.">
+<link rel="canonical" href="https://xxlegendplayzzxx.github.io/esrever/es/">
+<link rel="alternate" hreflang="en" href="https://xxlegendplayzzxx.github.io/esrever/">
+<link rel="alternate" hreflang="de" href="https://xxlegendplayzzxx.github.io/esrever/de/">
+<link rel="alternate" hreflang="es" href="https://xxlegendplayzzxx.github.io/esrever/es/">
+<link rel="alternate" hreflang="fr" href="https://xxlegendplayzzxx.github.io/esrever/fr/">
+<link rel="alternate" hreflang="it" href="https://xxlegendplayzzxx.github.io/esrever/it/">
+<link rel="alternate" hreflang="nl" href="https://xxlegendplayzzxx.github.io/esrever/nl/">
+<link rel="alternate" hreflang="pl" href="https://xxlegendplayzzxx.github.io/esrever/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://xxlegendplayzzxx.github.io/esrever/pt/">
+<link rel="alternate" hreflang="sv" href="https://xxlegendplayzzxx.github.io/esrever/sv/">
+<link rel="alternate" hreflang="tr" href="https://xxlegendplayzzxx.github.io/esrever/tr/">
+<link rel="alternate" hreflang="ja" href="https://xxlegendplayzzxx.github.io/esrever/ja/">
+<link rel="alternate" hreflang="ko" href="https://xxlegendplayzzxx.github.io/esrever/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xxlegendplayzzxx.github.io/esrever/zh/">
+<link rel="alternate" hreflang="x-default" href="https://xxlegendplayzzxx.github.io/esrever/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reverse Audio Game: Esrever">
+<meta property="og:title" content="Reverse Audio Game: Esrever | El reto de cantar al revés">
+<meta property="og:description" content="Juego gratuito de audio al revés para iPhone y iPad: graba una frase, escúchala al revés, imítala y oye tu imitación al derecho. Sin anuncios.">
+<meta property="og:url" content="https://xxlegendplayzzxx.github.io/esrever/es/">
+<meta property="og:image" content="https://xxlegendplayzzxx.github.io/esrever/icon.png">
+<meta name="apple-itunes-app" content="app-id=6837282823">
 <link rel="icon" href="../icon.png">
 <style>
 @font-face{font-family:Bricolage;font-weight:800;font-display:swap;src:url("../bricolage.ttf") format("truetype")}
-:root{--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#857E91;--line:#EADCCB;--accent:#D63A2E}
-@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468}}
+:root{color-scheme:light dark;--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#756E82;--line:#EADCCB;--accent:#D63A2E;--say:#F0483C;--say-soft:#FFE3DE;--back:#0B8F8C;--back-soft:#D5F1EF;--copy:#C77F00;--copy-soft:#FFEFC9;--reveal:#CC3576;--reveal-soft:#FBE0EC}
+@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468;--say:#FF7468;--say-soft:#3D2224;--back:#3CCFCB;--back-soft:#163332;--copy:#FFC14D;--copy-soft:#3A2E14;--reveal:#FF6FA8;--reveal-soft:#3B1F2C}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -19,11 +41,14 @@ header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
 .brand{display:flex;align-items:center;gap:10px;font:800 22px/1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;letter-spacing:-.3px}
 .brand img{width:34px;height:34px;border-radius:8px}
-nav a{color:var(--body);text-decoration:none;font-size:15px;margin-left:18px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--body);text-decoration:none;font-size:15px}
 nav a[aria-current]{color:var(--ink);font-weight:600}
 main{padding:44px 0 56px}
-h1{font:800 40px/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
+h1{font:800 clamp(28px,8.5vw,40px)/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
 h2{font:600 19px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:34px 0 6px}
+h1,h2{overflow-wrap:anywhere}
+@media (max-width:400px){h1,h2{hyphens:auto;-webkit-hyphens:auto}}
 p{margin:0 0 14px}
 .lead{font-size:19px}
 .meta{color:var(--muted);font-size:15px}
@@ -31,10 +56,38 @@ p{margin:0 0 14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin-top:26px}
 .card h2:first-child{margin-top:18px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:22px 0 40px}
-footer .langs{margin:0 0 10px}
-footer .langs a{margin-right:14px;color:var(--muted);white-space:nowrap}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px}
+footer .langs a{color:var(--muted)}
 footer .langs a[aria-current]{color:var(--ink);font-weight:600}
+
+.wrap{max-width:1040px}
+main{padding-top:32px}
+img{max-width:100%;height:auto;display:block}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.04;letter-spacing:-1.2px}
+main h2{font:800 clamp(27px,3.6vw,36px)/1.14 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.5px;margin:0 0 18px}
+h3{font-size:18px;line-height:1.35;color:var(--ink);margin:0 0 4px}
+main section{margin-top:72px}
+.kicker{color:var(--ink);font-weight:600;margin:0 0 12px}
+.hero,.pair{display:grid;gap:36px 56px}
+.hero{align-items:center}
+.pair .shot{margin-bottom:28px}
+.pair h2{font-size:clamp(25px,3vw,30px);margin-bottom:10px}
+.shot{width:min(100%,270px);border-radius:26px;margin:0 auto}
+.steps{display:grid;gap:14px;list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.steps li{border-radius:20px;padding:20px;background:var(--soft)}
+.steps svg{display:block;width:100%;height:64px;margin-bottom:14px;fill:var(--strong)}
+.steps p,.faq p{margin:0}
+.say{--soft:var(--say-soft);--strong:var(--say)}.back{--soft:var(--back-soft);--strong:var(--back)}.copy{--soft:var(--copy-soft);--strong:var(--copy)}.reveal{--soft:var(--reveal-soft);--strong:var(--reveal)}
+.list{margin:0;padding-left:22px}
+.list li{margin:0 0 8px;padding-left:4px}
+.plans{display:grid;gap:14px;margin-bottom:14px}
+.plans>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 24px 14px}
+.plans h3{font-size:20px;margin-bottom:10px}
+.faq{display:grid;gap:26px 44px}
+.get{text-align:center}
+@media (min-width:760px){.hero{grid-template-columns:1.35fr 1fr}.pair{grid-template-columns:1fr 1fr}.plans,.faq{grid-template-columns:1fr 1fr}main section{margin-top:96px}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"Reverse Audio Game: Esrever","alternateName":"Esrever","description":"Esrever es un juego gratuito de audio al revés para iPhone y iPad. Graba una frase, escúchala al revés, imita ese sonido tan raro y luego escucha tu imitación al derecho. Es el reto de cantar al revés en una sola app, con intentos ilimitados y sin anuncios.","url":"https://xxlegendplayzzxx.github.io/esrever/es/","image":"https://xxlegendplayzzxx.github.io/esrever/icon.png","downloadUrl":"https://apps.apple.com/app/id6837282823","installUrl":"https://apps.apple.com/app/id6837282823","applicationCategory":"GameApplication","operatingSystem":"iOS 16.4, iPadOS 16.4","inLanguage":["en","de","es","fr","it","nl","pl","pt-BR","sv","tr","ja","ko","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Dillon Pinto"}},{"@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Qué es el reto de cantar al revés?","acceptedAnswer":{"@type":"Answer","text":"En el «reverse singing challenge» te grabas diciendo o cantando algo, lo reproduces al revés y te grabas imitando ese sonido. Al darle la vuelta a tu imitación, debería sonar como el original. Casi nunca lo consigue, y ahí está la gracia."}},{"@type":"Question","name":"¿Hay una app para hacerlo en el iPhone?","acceptedAnswer":{"@type":"Answer","text":"Sí. Esrever hace todo el reto en un solo sitio: graba, invierte y reproduce el sonido, así que no tienes que editar nada. Funciona en iPhone y iPad con iOS o iPadOS 16.4 o posterior. No hay versión para Android."}},{"@type":"Question","name":"¿Es gratis? ¿Tiene anuncios?","acceptedAnswer":{"@type":"Answer","text":"El juego es gratis, con intentos ilimitados, y nadie ve anuncios. Esrever Pro es opcional y añade más fiestas, paquetes de frases y efectos de voz."}},{"@type":"Question","name":"¿Puedo usarlo con una canción?","acceptedAnswer":{"@type":"Answer","text":"Puedes cantar lo que quieras, hasta 15 segundos cada vez. Esrever invierte lo que grabas con el micrófono; no puede importar canciones, archivos de audio ni vídeos."}},{"@type":"Question","name":"¿Funciona sin internet?","acceptedAnswer":{"@type":"Answer","text":"Sí. Grabar, invertir y reproducir se hace en tu dispositivo. Solo necesitas conexión para descargar la app, compartir y comprar o restaurar Pro."}},{"@type":"Question","name":"¿Quién puede oír mis grabaciones?","acceptedAnswer":{"@type":"Answer","text":"Solo tú, a menos que las compartas. Las grabaciones se quedan en tu dispositivo, no hay cuenta y el micrófono solo se usa mientras grabas."}},{"@type":"Question","name":"¿Es adecuado para niños?","acceptedAnswer":{"@type":"Answer","text":"En el App Store está clasificado para mayores de 4 años. No hay anuncios, ni cuentas, ni chat con desconocidos. Las compras pasan por Apple y se pueden desactivar en Tiempo de uso."}}]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -42,9 +95,56 @@ footer .langs a[aria-current]{color:var(--ink);font-weight:600}
 <nav><a href="../es/support/">Ayuda</a><a href="../es/privacy/">Privacidad</a></nav>
 </div></header>
 <main><div class="wrap">
+<div class="hero"><div>
+<p class="kicker">Reverse Audio Game: Esrever</p>
 <h1>¿Puedes decirlo al revés?</h1>
-<p class="lead">Esrever es un juego de cantar al revés para iPhone y iPad. Graba una frase, escúchala al revés, imita ese sonido y luego escucha tu imitación al derecho. Juega por tu cuenta, con intentos ilimitados y sin anuncios, o pasa el teléfono de mano en mano en el modo fiesta.</p>
+<p class="lead">Esrever es un juego gratuito de audio al revés para iPhone y iPad. Graba una frase, escúchala al revés, imita ese sonido tan raro y luego escucha tu imitación al derecho. Es el reto de cantar al revés en una sola app, con intentos ilimitados y sin anuncios.</p>
 <p><a class="button" href="https://apps.apple.com/app/id6837282823">Descarga la app</a></p>
+</div><img class="shot" src="../shots/es-play.jpg" width="506" height="1100" alt="Dilo. Dale la vuelta. Cántalo."></div>
+<section>
+<h2>Cómo funciona el reto del audio al revés</h2>
+<ol class="steps">
+<li class="say"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="27" width="6" height="10" rx="3"/><rect x="12.0" y="17" width="6" height="30" rx="3"/><rect x="22.0" y="6" width="6" height="52" rx="3"/><rect x="32.0" y="2" width="6" height="60" rx="3"/><rect x="42.0" y="9" width="6" height="46" rx="3"/><rect x="52.0" y="15" width="6" height="34" rx="3"/><rect x="62.0" y="21" width="6" height="22" rx="3"/><rect x="72.0" y="25" width="6" height="14" rx="3"/><rect x="82.0" y="29" width="6" height="6" rx="3"/><rect x="92.0" y="22" width="6" height="20" rx="3"/><rect x="102.0" y="10" width="6" height="44" rx="3"/><rect x="112.0" y="4" width="6" height="56" rx="3"/><rect x="122.0" y="12" width="6" height="40" rx="3"/><rect x="132.0" y="18" width="6" height="28" rx="3"/><rect x="142.0" y="24" width="6" height="16" rx="3"/><rect x="152.0" y="28" width="6" height="8" rx="3"/><rect x="162.0" y="30" width="6" height="4" rx="3"/><rect x="172.0" y="14" width="6" height="36" rx="3"/><rect x="182.0" y="3" width="6" height="58" rx="3"/><rect x="192.0" y="8" width="6" height="48" rx="3"/><rect x="202.0" y="13" width="6" height="38" rx="3"/><rect x="212.0" y="19" width="6" height="26" rx="3"/><rect x="222.0" y="23" width="6" height="18" rx="3"/><rect x="232.0" y="26" width="6" height="12" rx="3"/><rect x="242.0" y="28" width="6" height="8" rx="3"/><rect x="252.0" y="30" width="6" height="4" rx="3"/></svg><h3>Dilo</h3><p>Graba una frase corta o canta un trozo, de hasta 15 segundos.</p></li>
+<li class="back"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="30" width="6" height="4" rx="3"/><rect x="12.0" y="28" width="6" height="8" rx="3"/><rect x="22.0" y="26" width="6" height="12" rx="3"/><rect x="32.0" y="23" width="6" height="18" rx="3"/><rect x="42.0" y="19" width="6" height="26" rx="3"/><rect x="52.0" y="13" width="6" height="38" rx="3"/><rect x="62.0" y="8" width="6" height="48" rx="3"/><rect x="72.0" y="3" width="6" height="58" rx="3"/><rect x="82.0" y="14" width="6" height="36" rx="3"/><rect x="92.0" y="30" width="6" height="4" rx="3"/><rect x="102.0" y="28" width="6" height="8" rx="3"/><rect x="112.0" y="24" width="6" height="16" rx="3"/><rect x="122.0" y="18" width="6" height="28" rx="3"/><rect x="132.0" y="12" width="6" height="40" rx="3"/><rect x="142.0" y="4" width="6" height="56" rx="3"/><rect x="152.0" y="10" width="6" height="44" rx="3"/><rect x="162.0" y="22" width="6" height="20" rx="3"/><rect x="172.0" y="29" width="6" height="6" rx="3"/><rect x="182.0" y="25" width="6" height="14" rx="3"/><rect x="192.0" y="21" width="6" height="22" rx="3"/><rect x="202.0" y="15" width="6" height="34" rx="3"/><rect x="212.0" y="9" width="6" height="46" rx="3"/><rect x="222.0" y="2" width="6" height="60" rx="3"/><rect x="232.0" y="6" width="6" height="52" rx="3"/><rect x="242.0" y="17" width="6" height="30" rx="3"/><rect x="252.0" y="27" width="6" height="10" rx="3"/></svg><h3>Al revés</h3><p>Escúchalo al revés todas las veces que quieras.</p></li>
+<li class="copy"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="29" width="6" height="6" rx="3"/><rect x="12.0" y="26.5" width="6" height="11" rx="3"/><rect x="22.0" y="24" width="6" height="16" rx="3"/><rect x="32.0" y="24.5" width="6" height="15" rx="3"/><rect x="42.0" y="16" width="6" height="32" rx="3"/><rect x="52.0" y="16.5" width="6" height="31" rx="3"/><rect x="62.0" y="5.5" width="6" height="53" rx="3"/><rect x="72.0" y="6" width="6" height="52" rx="3"/><rect x="82.0" y="19" width="6" height="26" rx="3"/><rect x="92.0" y="27.5" width="6" height="9" rx="3"/><rect x="102.0" y="26.5" width="6" height="11" rx="3"/><rect x="112.0" y="21" width="6" height="22" rx="3"/><rect x="122.0" y="20" width="6" height="24" rx="3"/><rect x="132.0" y="8" width="6" height="48" rx="3"/><rect x="142.0" y="2" width="6" height="60" rx="3"/><rect x="152.0" y="14.5" width="6" height="35" rx="3"/><rect x="162.0" y="25.5" width="6" height="13" rx="3"/><rect x="172.0" y="26.5" width="6" height="11" rx="3"/><rect x="182.0" y="23" width="6" height="18" rx="3"/><rect x="192.0" y="18" width="6" height="28" rx="3"/><rect x="202.0" y="17.5" width="6" height="29" rx="3"/><rect x="212.0" y="5.5" width="6" height="53" rx="3"/><rect x="222.0" y="1" width="6" height="62" rx="3"/><rect x="232.0" y="10" width="6" height="44" rx="3"/><rect x="242.0" y="20" width="6" height="24" rx="3"/><rect x="252.0" y="25.5" width="6" height="13" rx="3"/></svg><h3>Imítalo</h3><p>Grábate imitando ese sonido al revés.</p></li>
+<li class="reveal"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="25.5" width="6" height="13" rx="3"/><rect x="12.0" y="20" width="6" height="24" rx="3"/><rect x="22.0" y="10" width="6" height="44" rx="3"/><rect x="32.0" y="1" width="6" height="62" rx="3"/><rect x="42.0" y="5.5" width="6" height="53" rx="3"/><rect x="52.0" y="17.5" width="6" height="29" rx="3"/><rect x="62.0" y="18" width="6" height="28" rx="3"/><rect x="72.0" y="23" width="6" height="18" rx="3"/><rect x="82.0" y="26.5" width="6" height="11" rx="3"/><rect x="92.0" y="25.5" width="6" height="13" rx="3"/><rect x="102.0" y="14.5" width="6" height="35" rx="3"/><rect x="112.0" y="2" width="6" height="60" rx="3"/><rect x="122.0" y="8" width="6" height="48" rx="3"/><rect x="132.0" y="20" width="6" height="24" rx="3"/><rect x="142.0" y="21" width="6" height="22" rx="3"/><rect x="152.0" y="26.5" width="6" height="11" rx="3"/><rect x="162.0" y="27.5" width="6" height="9" rx="3"/><rect x="172.0" y="19" width="6" height="26" rx="3"/><rect x="182.0" y="6" width="6" height="52" rx="3"/><rect x="192.0" y="5.5" width="6" height="53" rx="3"/><rect x="202.0" y="16.5" width="6" height="31" rx="3"/><rect x="212.0" y="16" width="6" height="32" rx="3"/><rect x="222.0" y="24.5" width="6" height="15" rx="3"/><rect x="232.0" y="24" width="6" height="16" rx="3"/><rect x="242.0" y="26.5" width="6" height="11" rx="3"/><rect x="252.0" y="29" width="6" height="6" rx="3"/></svg><h3>Resultado</h3><p>Tu imitación vuelve a sonar al derecho. ¿Se parece a lo que dijiste?</p></li>
+</ol>
+</section>
+<section>
+<h2>Trucos para imitarlo mejor</h2>
+<ul class="list"><li>Empieza con algo corto. Dos o tres palabras son mucho más fáciles que una frase entera.</li><li>Imita el sonido, no las palabras. Es normal que no tenga sentido.</li><li>Escúchalo varias veces antes y sigue la melodía: dónde sube, dónde baja y dónde se corta.</li><li>Cuenta con comienzos suaves y finales bruscos. Al revés, casi todas las palabras crecen poco a poco y se cortan de golpe.</li></ul>
+</section>
+<section class="pair">
+<div><img class="shot" src="../shots/es-party.jpg" width="506" height="1100" alt="Modo fiesta de 2 a 8 jugadores" loading="lazy">
+<h2>Juega con tus amigos</h2>
+<p>El modo fiesta es para 2 a 8 jugadores y un solo teléfono. Un jugador dice una frase secreta, el siguiente la escucha al revés y la imita, y todos escuchan esa imitación al derecho e intentan adivinar qué se dijo. Los aciertos suman puntos. Tu primera fiesta es gratis.</p></div>
+<div><img class="shot" src="../shots/es-video.jpg" width="506" height="1100" alt="Haz de cada ronda un vídeo" loading="lazy">
+<h2>Convierte una ronda en vídeo</h2>
+<p>Comparte cualquier ronda como vídeo vertical: lo que dijiste, cómo suena al revés y tu imitación otra vez al derecho. El vídeo se crea en tu teléfono y compartirlo es gratis.</p></div>
+</section>
+<section>
+<h2>Qué es gratis y qué incluye Pro</h2>
+<div class="plans">
+<div><h3>Gratis</h3><ul class="list"><li>Todo el juego, con intentos ilimitados</li><li>20 frases para empezar, o di la tuya</li><li>Tu primera fiesta</li><li>Vídeos y sonidos para compartir</li><li>Sin anuncios, nunca</li></ul></div>
+<div><h3>Esrever Pro</h3><ul class="list"><li>Todas las fiestas después de la primera</li><li>Todos los paquetes de frases: trabalenguas, refranes, animales, comida y lugares</li><li>Efectos de voz y control de velocidad</li><li>Guardar cualquier clip para siempre</li></ul></div>
+</div>
+<p class="meta">Pro es opcional: un pago único o una suscripción semanal. El App Store muestra el precio en tu moneda.</p>
+</section>
+<section>
+<h2>Preguntas y respuestas</h2>
+<div class="faq">
+<div><h3>¿Qué es el reto de cantar al revés?</h3><p>En el «reverse singing challenge» te grabas diciendo o cantando algo, lo reproduces al revés y te grabas imitando ese sonido. Al darle la vuelta a tu imitación, debería sonar como el original. Casi nunca lo consigue, y ahí está la gracia.</p></div>
+<div><h3>¿Hay una app para hacerlo en el iPhone?</h3><p>Sí. Esrever hace todo el reto en un solo sitio: graba, invierte y reproduce el sonido, así que no tienes que editar nada. Funciona en iPhone y iPad con iOS o iPadOS 16.4 o posterior. No hay versión para Android.</p></div>
+<div><h3>¿Es gratis? ¿Tiene anuncios?</h3><p>El juego es gratis, con intentos ilimitados, y nadie ve anuncios. Esrever Pro es opcional y añade más fiestas, paquetes de frases y efectos de voz.</p></div>
+<div><h3>¿Puedo usarlo con una canción?</h3><p>Puedes cantar lo que quieras, hasta 15 segundos cada vez. Esrever invierte lo que grabas con el micrófono; no puede importar canciones, archivos de audio ni vídeos.</p></div>
+<div><h3>¿Funciona sin internet?</h3><p>Sí. Grabar, invertir y reproducir se hace en tu dispositivo. Solo necesitas conexión para descargar la app, compartir y comprar o restaurar Pro.</p></div>
+<div><h3>¿Quién puede oír mis grabaciones?</h3><p>Solo tú, a menos que las compartas. Las grabaciones se quedan en tu dispositivo, no hay cuenta y el micrófono solo se usa mientras grabas.</p></div>
+<div><h3>¿Es adecuado para niños?</h3><p>En el App Store está clasificado para mayores de 4 años. No hay anuncios, ni cuentas, ni chat con desconocidos. Las compras pasan por Apple y se pueden desactivar en Tiempo de uso.</p></div>
+</div>
+</section>
+<section class="get">
+<p><a class="button" href="https://apps.apple.com/app/id6837282823">Descarga la app</a></p>
+</section>
 </div></main>
 <footer><div class="wrap">
 <p class="langs"><a href=".././" lang="en">English</a><a href="../de/" lang="de">Deutsch</a><a href="../es/" aria-current="true" lang="es">Español</a><a href="../fr/" lang="fr">Français</a><a href="../it/" lang="it">Italiano</a><a href="../nl/" lang="nl">Nederlands</a><a href="../pl/" lang="pl">Polski</a><a href="../pt/" lang="pt-BR">Português</a><a href="../sv/" lang="sv">Svenska</a><a href="../tr/" lang="tr">Türkçe</a><a href="../ja/" lang="ja">日本語</a><a href="../ko/" lang="ko">한국어</a><a href="../zh/" lang="zh-Hant">繁體中文</a></p>

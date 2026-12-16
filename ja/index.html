@@ -3,13 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esrever · しゃべって、逆再生を聴いて、まねして、そのまねを逆再生で聴こう。</title>
-<meta name="description" content="しゃべって、逆再生を聴いて、まねして、そのまねを逆再生で聴こう。">
+<title>Reverse Audio Game: Esrever | 逆再生チャレンジの無料アプリ</title>
+<meta name="description" content="iPhoneとiPadで遊べる無料の逆再生ゲーム。ことばを録音して逆再生で聴き、音をまねして、まねを元の向きで聴こう。広告なし、何度でも挑戦できます。">
+<link rel="canonical" href="https://xxlegendplayzzxx.github.io/esrever/ja/">
+<link rel="alternate" hreflang="en" href="https://xxlegendplayzzxx.github.io/esrever/">
+<link rel="alternate" hreflang="de" href="https://xxlegendplayzzxx.github.io/esrever/de/">
+<link rel="alternate" hreflang="es" href="https://xxlegendplayzzxx.github.io/esrever/es/">
+<link rel="alternate" hreflang="fr" href="https://xxlegendplayzzxx.github.io/esrever/fr/">
+<link rel="alternate" hreflang="it" href="https://xxlegendplayzzxx.github.io/esrever/it/">
+<link rel="alternate" hreflang="nl" href="https://xxlegendplayzzxx.github.io/esrever/nl/">
+<link rel="alternate" hreflang="pl" href="https://xxlegendplayzzxx.github.io/esrever/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://xxlegendplayzzxx.github.io/esrever/pt/">
+<link rel="alternate" hreflang="sv" href="https://xxlegendplayzzxx.github.io/esrever/sv/">
+<link rel="alternate" hreflang="tr" href="https://xxlegendplayzzxx.github.io/esrever/tr/">
+<link rel="alternate" hreflang="ja" href="https://xxlegendplayzzxx.github.io/esrever/ja/">
+<link rel="alternate" hreflang="ko" href="https://xxlegendplayzzxx.github.io/esrever/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xxlegendplayzzxx.github.io/esrever/zh/">
+<link rel="alternate" hreflang="x-default" href="https://xxlegendplayzzxx.github.io/esrever/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reverse Audio Game: Esrever">
+<meta property="og:title" content="Reverse Audio Game: Esrever | 逆再生チャレンジの無料アプリ">
+<meta property="og:description" content="iPhoneとiPadで遊べる無料の逆再生ゲーム。ことばを録音して逆再生で聴き、音をまねして、まねを元の向きで聴こう。広告なし、何度でも挑戦できます。">
+<meta property="og:url" content="https://xxlegendplayzzxx.github.io/esrever/ja/">
+<meta property="og:image" content="https://xxlegendplayzzxx.github.io/esrever/icon.png">
+<meta name="apple-itunes-app" content="app-id=6837282823">
 <link rel="icon" href="../icon.png">
 <style>
 @font-face{font-family:Bricolage;font-weight:800;font-display:swap;src:url("../bricolage.ttf") format("truetype")}
-:root{--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#857E91;--line:#EADCCB;--accent:#D63A2E}
-@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468}}
+:root{color-scheme:light dark;--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#756E82;--line:#EADCCB;--accent:#D63A2E;--say:#F0483C;--say-soft:#FFE3DE;--back:#0B8F8C;--back-soft:#D5F1EF;--copy:#C77F00;--copy-soft:#FFEFC9;--reveal:#CC3576;--reveal-soft:#FBE0EC}
+@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468;--say:#FF7468;--say-soft:#3D2224;--back:#3CCFCB;--back-soft:#163332;--copy:#FFC14D;--copy-soft:#3A2E14;--reveal:#FF6FA8;--reveal-soft:#3B1F2C}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -19,11 +41,14 @@ header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
 .brand{display:flex;align-items:center;gap:10px;font:800 22px/1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;letter-spacing:-.3px}
 .brand img{width:34px;height:34px;border-radius:8px}
-nav a{color:var(--body);text-decoration:none;font-size:15px;margin-left:18px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--body);text-decoration:none;font-size:15px}
 nav a[aria-current]{color:var(--ink);font-weight:600}
 main{padding:44px 0 56px}
-h1{font:800 40px/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
+h1{font:800 clamp(28px,8.5vw,40px)/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
 h2{font:600 19px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:34px 0 6px}
+h1,h2{overflow-wrap:anywhere}
+@media (max-width:400px){h1,h2{hyphens:auto;-webkit-hyphens:auto}}
 p{margin:0 0 14px}
 .lead{font-size:19px}
 .meta{color:var(--muted);font-size:15px}
@@ -31,10 +56,38 @@ p{margin:0 0 14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin-top:26px}
 .card h2:first-child{margin-top:18px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:22px 0 40px}
-footer .langs{margin:0 0 10px}
-footer .langs a{margin-right:14px;color:var(--muted);white-space:nowrap}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px}
+footer .langs a{color:var(--muted)}
 footer .langs a[aria-current]{color:var(--ink);font-weight:600}
+
+.wrap{max-width:1040px}
+main{padding-top:32px}
+img{max-width:100%;height:auto;display:block}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.04;letter-spacing:-1.2px}
+main h2{font:800 clamp(27px,3.6vw,36px)/1.14 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.5px;margin:0 0 18px}
+h3{font-size:18px;line-height:1.35;color:var(--ink);margin:0 0 4px}
+main section{margin-top:72px}
+.kicker{color:var(--ink);font-weight:600;margin:0 0 12px}
+.hero,.pair{display:grid;gap:36px 56px}
+.hero{align-items:center}
+.pair .shot{margin-bottom:28px}
+.pair h2{font-size:clamp(25px,3vw,30px);margin-bottom:10px}
+.shot{width:min(100%,270px);border-radius:26px;margin:0 auto}
+.steps{display:grid;gap:14px;list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.steps li{border-radius:20px;padding:20px;background:var(--soft)}
+.steps svg{display:block;width:100%;height:64px;margin-bottom:14px;fill:var(--strong)}
+.steps p,.faq p{margin:0}
+.say{--soft:var(--say-soft);--strong:var(--say)}.back{--soft:var(--back-soft);--strong:var(--back)}.copy{--soft:var(--copy-soft);--strong:var(--copy)}.reveal{--soft:var(--reveal-soft);--strong:var(--reveal)}
+.list{margin:0;padding-left:22px}
+.list li{margin:0 0 8px;padding-left:4px}
+.plans{display:grid;gap:14px;margin-bottom:14px}
+.plans>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 24px 14px}
+.plans h3{font-size:20px;margin-bottom:10px}
+.faq{display:grid;gap:26px 44px}
+.get{text-align:center}
+@media (min-width:760px){.hero{grid-template-columns:1.35fr 1fr}.pair{grid-template-columns:1fr 1fr}.plans,.faq{grid-template-columns:1fr 1fr}main section{margin-top:96px}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"Reverse Audio Game: Esrever","alternateName":"Esrever","description":"Esreverは、iPhoneとiPadで遊べる無料の逆再生ゲームです。ことばを録音して逆再生で聴き、その不思議な音をまねしたら、まねを逆再生して元の向きで聴いてみましょう。話題の逆再生チャレンジが、このアプリひとつで楽しめます。何度でも挑戦でき、広告はありません。","url":"https://xxlegendplayzzxx.github.io/esrever/ja/","image":"https://xxlegendplayzzxx.github.io/esrever/icon.png","downloadUrl":"https://apps.apple.com/app/id6837282823","installUrl":"https://apps.apple.com/app/id6837282823","applicationCategory":"GameApplication","operatingSystem":"iOS 16.4, iPadOS 16.4","inLanguage":["en","de","es","fr","it","nl","pl","pt-BR","sv","tr","ja","ko","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Dillon Pinto"}},{"@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"逆再生チャレンジとは？","acceptedAnswer":{"@type":"Answer","text":"英語では「reverse singing challenge」と呼ばれる遊びです。しゃべったり歌ったりした声を録音して逆再生し、その音をまねしてまた録音します。まねを逆再生すると、元のことばに聞こえるはず。なかなかそうならないのが、おもしろいところです。"}},{"@type":"Question","name":"iPhoneで遊べるアプリはありますか？","acceptedAnswer":{"@type":"Answer","text":"あります。Esreverなら、録音も逆再生もまねの答え合わせもひとつのアプリでできるので、編集はいりません。iOSまたはiPadOS 16.4以降のiPhoneとiPadに対応しています。Android版はありません。"}},{"@type":"Question","name":"無料ですか？広告はありますか？","acceptedAnswer":{"@type":"Answer","text":"ゲームは無料で、何度でも挑戦できます。広告は誰にも表示されません。Esrever Proはオプションで、パーティーゲーム、お題パック、ボイスエフェクトが増えます。"}},{"@type":"Question","name":"歌でも遊べますか？","acceptedAnswer":{"@type":"Answer","text":"好きな歌を歌って録音できます（1回15秒まで）。Esreverが逆再生するのは、マイクで録音した音です。曲や音声ファイル、動画を読み込むことはできません。"}},{"@type":"Question","name":"インターネットがなくても遊べますか？","acceptedAnswer":{"@type":"Answer","text":"遊べます。録音も逆再生も、お使いのデバイスの中で行われます。接続が必要なのは、アプリのダウンロード、共有、Proの購入や復元のときだけです。"}},{"@type":"Question","name":"録音を誰かに聞かれませんか？","acceptedAnswer":{"@type":"Answer","text":"共有しないかぎり、聞けるのは自分だけです。録音はデバイスの中に保存され、アカウントはなく、マイクを使うのは録音中だけです。"}},{"@type":"Question","name":"子どもが遊んでも大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"App Storeの年齢区分は4+です。広告もアカウントも、知らない人とのチャットもありません。購入はAppleを通して行われ、スクリーンタイムでオフにできます。"}}]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -42,9 +95,56 @@ footer .langs a[aria-current]{color:var(--ink);font-weight:600}
 <nav><a href="../ja/support/">サポート</a><a href="../ja/privacy/">プライバシー</a></nav>
 </div></header>
 <main><div class="wrap">
+<div class="hero"><div>
+<p class="kicker">Reverse Audio Game: Esrever</p>
 <h1>逆さまにしゃべれるかな？</h1>
-<p class="lead">Esreverは、iPhoneとiPadで遊べる逆再生の歌ゲームです。ことばを録音して逆再生で聴き、その逆さまの音をまねしたら、まねを逆再生して元の向きで聴いてみましょう。ひとりで何度でも広告なしで遊べるほか、パーティーモードならスマホを回してみんなで楽しめます。</p>
+<p class="lead">Esreverは、iPhoneとiPadで遊べる無料の逆再生ゲームです。ことばを録音して逆再生で聴き、その不思議な音をまねしたら、まねを逆再生して元の向きで聴いてみましょう。話題の逆再生チャレンジが、このアプリひとつで楽しめます。何度でも挑戦でき、広告はありません。</p>
 <p><a class="button" href="https://apps.apple.com/app/id6837282823">アプリを入手</a></p>
+</div><img class="shot" src="../shots/ja-play.jpg" width="506" height="1100" alt="しゃべって逆再生、​まねしよう"></div>
+<section>
+<h2>逆再生チャレンジの遊び方</h2>
+<ol class="steps">
+<li class="say"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="27" width="6" height="10" rx="3"/><rect x="12.0" y="17" width="6" height="30" rx="3"/><rect x="22.0" y="6" width="6" height="52" rx="3"/><rect x="32.0" y="2" width="6" height="60" rx="3"/><rect x="42.0" y="9" width="6" height="46" rx="3"/><rect x="52.0" y="15" width="6" height="34" rx="3"/><rect x="62.0" y="21" width="6" height="22" rx="3"/><rect x="72.0" y="25" width="6" height="14" rx="3"/><rect x="82.0" y="29" width="6" height="6" rx="3"/><rect x="92.0" y="22" width="6" height="20" rx="3"/><rect x="102.0" y="10" width="6" height="44" rx="3"/><rect x="112.0" y="4" width="6" height="56" rx="3"/><rect x="122.0" y="12" width="6" height="40" rx="3"/><rect x="132.0" y="18" width="6" height="28" rx="3"/><rect x="142.0" y="24" width="6" height="16" rx="3"/><rect x="152.0" y="28" width="6" height="8" rx="3"/><rect x="162.0" y="30" width="6" height="4" rx="3"/><rect x="172.0" y="14" width="6" height="36" rx="3"/><rect x="182.0" y="3" width="6" height="58" rx="3"/><rect x="192.0" y="8" width="6" height="48" rx="3"/><rect x="202.0" y="13" width="6" height="38" rx="3"/><rect x="212.0" y="19" width="6" height="26" rx="3"/><rect x="222.0" y="23" width="6" height="18" rx="3"/><rect x="232.0" y="26" width="6" height="12" rx="3"/><rect x="242.0" y="28" width="6" height="8" rx="3"/><rect x="252.0" y="30" width="6" height="4" rx="3"/></svg><h3>しゃべる</h3><p>短いことばや歌のワンフレーズを、15秒まで録音します。</p></li>
+<li class="back"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="30" width="6" height="4" rx="3"/><rect x="12.0" y="28" width="6" height="8" rx="3"/><rect x="22.0" y="26" width="6" height="12" rx="3"/><rect x="32.0" y="23" width="6" height="18" rx="3"/><rect x="42.0" y="19" width="6" height="26" rx="3"/><rect x="52.0" y="13" width="6" height="38" rx="3"/><rect x="62.0" y="8" width="6" height="48" rx="3"/><rect x="72.0" y="3" width="6" height="58" rx="3"/><rect x="82.0" y="14" width="6" height="36" rx="3"/><rect x="92.0" y="30" width="6" height="4" rx="3"/><rect x="102.0" y="28" width="6" height="8" rx="3"/><rect x="112.0" y="24" width="6" height="16" rx="3"/><rect x="122.0" y="18" width="6" height="28" rx="3"/><rect x="132.0" y="12" width="6" height="40" rx="3"/><rect x="142.0" y="4" width="6" height="56" rx="3"/><rect x="152.0" y="10" width="6" height="44" rx="3"/><rect x="162.0" y="22" width="6" height="20" rx="3"/><rect x="172.0" y="29" width="6" height="6" rx="3"/><rect x="182.0" y="25" width="6" height="14" rx="3"/><rect x="192.0" y="21" width="6" height="22" rx="3"/><rect x="202.0" y="15" width="6" height="34" rx="3"/><rect x="212.0" y="9" width="6" height="46" rx="3"/><rect x="222.0" y="2" width="6" height="60" rx="3"/><rect x="232.0" y="6" width="6" height="52" rx="3"/><rect x="242.0" y="17" width="6" height="30" rx="3"/><rect x="252.0" y="27" width="6" height="10" rx="3"/></svg><h3>逆再生</h3><p>逆再生の音を、好きなだけ聴きます。</p></li>
+<li class="copy"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="29" width="6" height="6" rx="3"/><rect x="12.0" y="26.5" width="6" height="11" rx="3"/><rect x="22.0" y="24" width="6" height="16" rx="3"/><rect x="32.0" y="24.5" width="6" height="15" rx="3"/><rect x="42.0" y="16" width="6" height="32" rx="3"/><rect x="52.0" y="16.5" width="6" height="31" rx="3"/><rect x="62.0" y="5.5" width="6" height="53" rx="3"/><rect x="72.0" y="6" width="6" height="52" rx="3"/><rect x="82.0" y="19" width="6" height="26" rx="3"/><rect x="92.0" y="27.5" width="6" height="9" rx="3"/><rect x="102.0" y="26.5" width="6" height="11" rx="3"/><rect x="112.0" y="21" width="6" height="22" rx="3"/><rect x="122.0" y="20" width="6" height="24" rx="3"/><rect x="132.0" y="8" width="6" height="48" rx="3"/><rect x="142.0" y="2" width="6" height="60" rx="3"/><rect x="152.0" y="14.5" width="6" height="35" rx="3"/><rect x="162.0" y="25.5" width="6" height="13" rx="3"/><rect x="172.0" y="26.5" width="6" height="11" rx="3"/><rect x="182.0" y="23" width="6" height="18" rx="3"/><rect x="192.0" y="18" width="6" height="28" rx="3"/><rect x="202.0" y="17.5" width="6" height="29" rx="3"/><rect x="212.0" y="5.5" width="6" height="53" rx="3"/><rect x="222.0" y="1" width="6" height="62" rx="3"/><rect x="232.0" y="10" width="6" height="44" rx="3"/><rect x="242.0" y="20" width="6" height="24" rx="3"/><rect x="252.0" y="25.5" width="6" height="13" rx="3"/></svg><h3>まねする</h3><p>逆再生の音をまねして録音します。</p></li>
+<li class="reveal"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="25.5" width="6" height="13" rx="3"/><rect x="12.0" y="20" width="6" height="24" rx="3"/><rect x="22.0" y="10" width="6" height="44" rx="3"/><rect x="32.0" y="1" width="6" height="62" rx="3"/><rect x="42.0" y="5.5" width="6" height="53" rx="3"/><rect x="52.0" y="17.5" width="6" height="29" rx="3"/><rect x="62.0" y="18" width="6" height="28" rx="3"/><rect x="72.0" y="23" width="6" height="18" rx="3"/><rect x="82.0" y="26.5" width="6" height="11" rx="3"/><rect x="92.0" y="25.5" width="6" height="13" rx="3"/><rect x="102.0" y="14.5" width="6" height="35" rx="3"/><rect x="112.0" y="2" width="6" height="60" rx="3"/><rect x="122.0" y="8" width="6" height="48" rx="3"/><rect x="132.0" y="20" width="6" height="24" rx="3"/><rect x="142.0" y="21" width="6" height="22" rx="3"/><rect x="152.0" y="26.5" width="6" height="11" rx="3"/><rect x="162.0" y="27.5" width="6" height="9" rx="3"/><rect x="172.0" y="19" width="6" height="26" rx="3"/><rect x="182.0" y="6" width="6" height="52" rx="3"/><rect x="192.0" y="5.5" width="6" height="53" rx="3"/><rect x="202.0" y="16.5" width="6" height="31" rx="3"/><rect x="212.0" y="16" width="6" height="32" rx="3"/><rect x="222.0" y="24.5" width="6" height="15" rx="3"/><rect x="232.0" y="24" width="6" height="16" rx="3"/><rect x="242.0" y="26.5" width="6" height="11" rx="3"/><rect x="252.0" y="29" width="6" height="6" rx="3"/></svg><h3>答え合わせ</h3><p>まねを逆再生すると、元の向きに戻ります。言ったとおりに聞こえるかな？</p></li>
+</ol>
+</section>
+<section>
+<h2>うまくまねするコツ</h2>
+<ul class="list"><li>まずは短いことばから。長い文より、2〜3語のほうがずっと簡単です。</li><li>ことばではなく、音をまねしましょう。意味不明に聞こえて正解です。</li><li>先に何回か聴いて、音の上がり下がりと、止まるところをつかみましょう。</li><li>出だしはやわらかく、終わりは急に。逆再生では、ほとんどのことばがだんだん大きくなって、ぷつっと切れます。</li></ul>
+</section>
+<section class="pair">
+<div><img class="shot" src="../shots/ja-party.jpg" width="506" height="1100" alt="2〜8人で​パーティーモード" loading="lazy">
+<h2>友達といっしょに遊ぶ</h2>
+<p>パーティーモードは2〜8人用で、スマホは1台あれば遊べます。1人がひみつのお題をしゃべり、次の人がそれを逆再生で聴いてまねします。そのまねを逆再生してみんなで聴き、何と言ったかを当てます。当たると得点が入ります。最初のパーティーゲームは無料です。</p></div>
+<div><img class="shot" src="../shots/ja-video.jpg" width="506" height="1100" alt="どのプレイも​そのまま動画に" loading="lazy">
+<h2>プレイを動画にする</h2>
+<p>どのプレイも、縦長の動画にして共有できます。しゃべったことば、その逆再生、元の向きに戻したまねが入ります。動画はスマホの中で作られ、共有は無料です。</p></div>
+</section>
+<section>
+<h2>無料でできること、Proでできること</h2>
+<div class="plans">
+<div><h3>無料</h3><ul class="list"><li>何度でも挑戦できるゲーム本体</li><li>20個のお題。自分で考えてもOK</li><li>最初のパーティーゲーム</li><li>共有できる動画と音声</li><li>広告は一切なし</li></ul></div>
+<div><h3>Esrever Pro</h3><ul class="list"><li>2回目以降のパーティーゲーム</li><li>すべてのお題パック：早口言葉、ことわざ、どうぶつ、食べもの、おでかけ</li><li>ボイスエフェクトと再生スピードの変更</li><li>好きな録音をずっとキープ</li></ul></div>
+</div>
+<p class="meta">Proは必要な人だけのオプションです。買い切りか週間サブスクリプションを選べます。価格はApp Storeでお住まいの国の通貨で表示されます。</p>
+</section>
+<section>
+<h2>よくある質問</h2>
+<div class="faq">
+<div><h3>逆再生チャレンジとは？</h3><p>英語では「reverse singing challenge」と呼ばれる遊びです。しゃべったり歌ったりした声を録音して逆再生し、その音をまねしてまた録音します。まねを逆再生すると、元のことばに聞こえるはず。なかなかそうならないのが、おもしろいところです。</p></div>
+<div><h3>iPhoneで遊べるアプリはありますか？</h3><p>あります。Esreverなら、録音も逆再生もまねの答え合わせもひとつのアプリでできるので、編集はいりません。iOSまたはiPadOS 16.4以降のiPhoneとiPadに対応しています。Android版はありません。</p></div>
+<div><h3>無料ですか？広告はありますか？</h3><p>ゲームは無料で、何度でも挑戦できます。広告は誰にも表示されません。Esrever Proはオプションで、パーティーゲーム、お題パック、ボイスエフェクトが増えます。</p></div>
+<div><h3>歌でも遊べますか？</h3><p>好きな歌を歌って録音できます（1回15秒まで）。Esreverが逆再生するのは、マイクで録音した音です。曲や音声ファイル、動画を読み込むことはできません。</p></div>
+<div><h3>インターネットがなくても遊べますか？</h3><p>遊べます。録音も逆再生も、お使いのデバイスの中で行われます。接続が必要なのは、アプリのダウンロード、共有、Proの購入や復元のときだけです。</p></div>
+<div><h3>録音を誰かに聞かれませんか？</h3><p>共有しないかぎり、聞けるのは自分だけです。録音はデバイスの中に保存され、アカウントはなく、マイクを使うのは録音中だけです。</p></div>
+<div><h3>子どもが遊んでも大丈夫ですか？</h3><p>App Storeの年齢区分は4+です。広告もアカウントも、知らない人とのチャットもありません。購入はAppleを通して行われ、スクリーンタイムでオフにできます。</p></div>
+</div>
+</section>
+<section class="get">
+<p><a class="button" href="https://apps.apple.com/app/id6837282823">アプリを入手</a></p>
+</section>
 </div></main>
 <footer><div class="wrap">
 <p class="langs"><a href=".././" lang="en">English</a><a href="../de/" lang="de">Deutsch</a><a href="../es/" lang="es">Español</a><a href="../fr/" lang="fr">Français</a><a href="../it/" lang="it">Italiano</a><a href="../nl/" lang="nl">Nederlands</a><a href="../pl/" lang="pl">Polski</a><a href="../pt/" lang="pt-BR">Português</a><a href="../sv/" lang="sv">Svenska</a><a href="../tr/" lang="tr">Türkçe</a><a href="../ja/" aria-current="true" lang="ja">日本語</a><a href="../ko/" lang="ko">한국어</a><a href="../zh/" lang="zh-Hant">繁體中文</a></p>

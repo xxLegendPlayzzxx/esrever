@@ -3,13 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esrever · 說一句，聽倒放，模仿它，再把模仿倒回來聽。</title>
-<meta name="description" content="說一句，聽倒放，模仿它，再把模仿倒回來聽。">
+<title>Reverse Audio Game: Esrever | 倒放挑戰免費 App</title>
+<meta name="description" content="適用於 iPhone 和 iPad 的免費倒放遊戲：錄一句話，聽它倒放，模仿倒放的聲音，再把你的模仿倒回來聽。沒有廣告，想試幾次都行。">
+<link rel="canonical" href="https://xxlegendplayzzxx.github.io/esrever/zh/">
+<link rel="alternate" hreflang="en" href="https://xxlegendplayzzxx.github.io/esrever/">
+<link rel="alternate" hreflang="de" href="https://xxlegendplayzzxx.github.io/esrever/de/">
+<link rel="alternate" hreflang="es" href="https://xxlegendplayzzxx.github.io/esrever/es/">
+<link rel="alternate" hreflang="fr" href="https://xxlegendplayzzxx.github.io/esrever/fr/">
+<link rel="alternate" hreflang="it" href="https://xxlegendplayzzxx.github.io/esrever/it/">
+<link rel="alternate" hreflang="nl" href="https://xxlegendplayzzxx.github.io/esrever/nl/">
+<link rel="alternate" hreflang="pl" href="https://xxlegendplayzzxx.github.io/esrever/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://xxlegendplayzzxx.github.io/esrever/pt/">
+<link rel="alternate" hreflang="sv" href="https://xxlegendplayzzxx.github.io/esrever/sv/">
+<link rel="alternate" hreflang="tr" href="https://xxlegendplayzzxx.github.io/esrever/tr/">
+<link rel="alternate" hreflang="ja" href="https://xxlegendplayzzxx.github.io/esrever/ja/">
+<link rel="alternate" hreflang="ko" href="https://xxlegendplayzzxx.github.io/esrever/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xxlegendplayzzxx.github.io/esrever/zh/">
+<link rel="alternate" hreflang="x-default" href="https://xxlegendplayzzxx.github.io/esrever/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reverse Audio Game: Esrever">
+<meta property="og:title" content="Reverse Audio Game: Esrever | 倒放挑戰免費 App">
+<meta property="og:description" content="適用於 iPhone 和 iPad 的免費倒放遊戲：錄一句話，聽它倒放，模仿倒放的聲音，再把你的模仿倒回來聽。沒有廣告，想試幾次都行。">
+<meta property="og:url" content="https://xxlegendplayzzxx.github.io/esrever/zh/">
+<meta property="og:image" content="https://xxlegendplayzzxx.github.io/esrever/icon.png">
+<meta name="apple-itunes-app" content="app-id=6837282823">
 <link rel="icon" href="../icon.png">
 <style>
 @font-face{font-family:Bricolage;font-weight:800;font-display:swap;src:url("../bricolage.ttf") format("truetype")}
-:root{--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#857E91;--line:#EADCCB;--accent:#D63A2E}
-@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468}}
+:root{color-scheme:light dark;--bg:#FFF6EC;--surface:#FFFFFF;--ink:#1E1A2E;--body:#4A4458;--muted:#756E82;--line:#EADCCB;--accent:#D63A2E;--say:#F0483C;--say-soft:#FFE3DE;--back:#0B8F8C;--back-soft:#D5F1EF;--copy:#C77F00;--copy-soft:#FFEFC9;--reveal:#CC3576;--reveal-soft:#FBE0EC}
+@media (prefers-color-scheme:dark){:root{--bg:#16131F;--surface:#221E2E;--ink:#FBF4EA;--body:#D6CFE0;--muted:#9C94AB;--line:#3A3449;--accent:#FF7468;--say:#FF7468;--say-soft:#3D2224;--back:#3CCFCB;--back-soft:#163332;--copy:#FFC14D;--copy-soft:#3A2E14;--reveal:#FF6FA8;--reveal-soft:#3B1F2C}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -19,11 +41,14 @@ header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
 .brand{display:flex;align-items:center;gap:10px;font:800 22px/1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;letter-spacing:-.3px}
 .brand img{width:34px;height:34px;border-radius:8px}
-nav a{color:var(--body);text-decoration:none;font-size:15px;margin-left:18px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--body);text-decoration:none;font-size:15px}
 nav a[aria-current]{color:var(--ink);font-weight:600}
 main{padding:44px 0 56px}
-h1{font:800 40px/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
+h1{font:800 clamp(28px,8.5vw,40px)/1.1 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);letter-spacing:-.8px;margin:0 0 14px}
 h2{font:600 19px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:34px 0 6px}
+h1,h2{overflow-wrap:anywhere}
+@media (max-width:400px){h1,h2{hyphens:auto;-webkit-hyphens:auto}}
 p{margin:0 0 14px}
 .lead{font-size:19px}
 .meta{color:var(--muted);font-size:15px}
@@ -31,10 +56,38 @@ p{margin:0 0 14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin-top:26px}
 .card h2:first-child{margin-top:18px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:22px 0 40px}
-footer .langs{margin:0 0 10px}
-footer .langs a{margin-right:14px;color:var(--muted);white-space:nowrap}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px}
+footer .langs a{color:var(--muted)}
 footer .langs a[aria-current]{color:var(--ink);font-weight:600}
+
+.wrap{max-width:1040px}
+main{padding-top:32px}
+img{max-width:100%;height:auto;display:block}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.04;letter-spacing:-1.2px}
+main h2{font:800 clamp(27px,3.6vw,36px)/1.14 Bricolage,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.5px;margin:0 0 18px}
+h3{font-size:18px;line-height:1.35;color:var(--ink);margin:0 0 4px}
+main section{margin-top:72px}
+.kicker{color:var(--ink);font-weight:600;margin:0 0 12px}
+.hero,.pair{display:grid;gap:36px 56px}
+.hero{align-items:center}
+.pair .shot{margin-bottom:28px}
+.pair h2{font-size:clamp(25px,3vw,30px);margin-bottom:10px}
+.shot{width:min(100%,270px);border-radius:26px;margin:0 auto}
+.steps{display:grid;gap:14px;list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.steps li{border-radius:20px;padding:20px;background:var(--soft)}
+.steps svg{display:block;width:100%;height:64px;margin-bottom:14px;fill:var(--strong)}
+.steps p,.faq p{margin:0}
+.say{--soft:var(--say-soft);--strong:var(--say)}.back{--soft:var(--back-soft);--strong:var(--back)}.copy{--soft:var(--copy-soft);--strong:var(--copy)}.reveal{--soft:var(--reveal-soft);--strong:var(--reveal)}
+.list{margin:0;padding-left:22px}
+.list li{margin:0 0 8px;padding-left:4px}
+.plans{display:grid;gap:14px;margin-bottom:14px}
+.plans>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 24px 14px}
+.plans h3{font-size:20px;margin-bottom:10px}
+.faq{display:grid;gap:26px 44px}
+.get{text-align:center}
+@media (min-width:760px){.hero{grid-template-columns:1.35fr 1fr}.pair{grid-template-columns:1fr 1fr}.plans,.faq{grid-template-columns:1fr 1fr}main section{margin-top:96px}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"Reverse Audio Game: Esrever","alternateName":"Esrever","description":"Esrever 是一款免費的倒放聲音遊戲，適用於 iPhone 和 iPad。錄一句話，聽它倒放，模仿那段怪怪的聲音，再把你的模仿倒回來聽。一個 App 就能玩倒放挑戰，想試幾次都行，也沒有廣告。","url":"https://xxlegendplayzzxx.github.io/esrever/zh/","image":"https://xxlegendplayzzxx.github.io/esrever/icon.png","downloadUrl":"https://apps.apple.com/app/id6837282823","installUrl":"https://apps.apple.com/app/id6837282823","applicationCategory":"GameApplication","operatingSystem":"iOS 16.4, iPadOS 16.4","inLanguage":["en","de","es","fr","it","nl","pl","pt-BR","sv","tr","ja","ko","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Dillon Pinto"}},{"@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"什麼是倒放挑戰？","acceptedAnswer":{"@type":"Answer","text":"英文叫做「reverse singing challenge」。你先錄下自己說話或唱歌，把它倒過來播放，再錄下自己模仿那段倒放的聲音。把你的模仿倒回來，聽起來應該要像原本的聲音。通常都不太像，好玩就在這裡。"}},{"@type":"Question","name":"iPhone 上有 App 可以玩嗎？","acceptedAnswer":{"@type":"Answer","text":"有。Esrever 把整個挑戰放在同一個地方：錄音、倒轉、播放都幫你做好，不用自己剪輯。支援 iOS 或 iPadOS 16.4 以上版本的 iPhone 和 iPad。沒有 Android 版本。"}},{"@type":"Question","name":"要付費嗎？有廣告嗎？","acceptedAnswer":{"@type":"Answer","text":"遊戲免費，想試幾次都行，而且所有人都不會看到廣告。Esrever Pro 可以自由選購，會增加更多派對遊戲、題庫和變聲效果。"}},{"@type":"Question","name":"可以用歌曲來玩嗎？","acceptedAnswer":{"@type":"Answer","text":"你可以唱任何想唱的歌，每次最長 15 秒。Esrever 倒轉的是你用麥克風錄下的聲音，無法匯入歌曲、音訊檔或影片。"}},{"@type":"Question","name":"沒有網路也能玩嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。錄音、倒轉和播放都在你的裝置上完成。只有下載 App、分享，以及購買或回復 Pro 時才需要連線。"}},{"@type":"Question","name":"誰聽得到我的錄音？","acceptedAnswer":{"@type":"Answer","text":"只有你，除非你分享出去。錄音會留在你的裝置上，不需要帳號，麥克風也只在錄音時使用。"}},{"@type":"Question","name":"適合小朋友玩嗎？","acceptedAnswer":{"@type":"Answer","text":"App Store 的年齡分級是 4+。沒有廣告、不用帳號，也不會和陌生人聊天。購買都透過 Apple 進行，可以在「螢幕使用時間」中關閉。"}}]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -42,9 +95,56 @@ footer .langs a[aria-current]{color:var(--ink);font-weight:600}
 <nav><a href="../zh/support/">支援</a><a href="../zh/privacy/">隱私權</a></nav>
 </div></header>
 <main><div class="wrap">
+<div class="hero"><div>
+<p class="kicker">Reverse Audio Game: Esrever</p>
 <h1>你會倒著說話嗎？</h1>
-<p class="lead">Esrever 是一款適用於 iPhone 和 iPad 的倒放唱歌遊戲。錄一句話，聽它倒放，模仿倒放的聲音，再把你的模仿倒回來聽。你可以自己玩，想試幾次都行，也沒有廣告；也可以開派對模式，大家把手機傳來傳去一起玩。</p>
+<p class="lead">Esrever 是一款免費的倒放聲音遊戲，適用於 iPhone 和 iPad。錄一句話，聽它倒放，模仿那段怪怪的聲音，再把你的模仿倒回來聽。一個 App 就能玩倒放挑戰，想試幾次都行，也沒有廣告。</p>
 <p><a class="button" href="https://apps.apple.com/app/id6837282823">下載 App</a></p>
+</div><img class="shot" src="../shots/zh-play.jpg" width="506" height="1100" alt="說一句，​倒過來，​唱回去！"></div>
+<section>
+<h2>倒放挑戰怎麼玩</h2>
+<ol class="steps">
+<li class="say"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="27" width="6" height="10" rx="3"/><rect x="12.0" y="17" width="6" height="30" rx="3"/><rect x="22.0" y="6" width="6" height="52" rx="3"/><rect x="32.0" y="2" width="6" height="60" rx="3"/><rect x="42.0" y="9" width="6" height="46" rx="3"/><rect x="52.0" y="15" width="6" height="34" rx="3"/><rect x="62.0" y="21" width="6" height="22" rx="3"/><rect x="72.0" y="25" width="6" height="14" rx="3"/><rect x="82.0" y="29" width="6" height="6" rx="3"/><rect x="92.0" y="22" width="6" height="20" rx="3"/><rect x="102.0" y="10" width="6" height="44" rx="3"/><rect x="112.0" y="4" width="6" height="56" rx="3"/><rect x="122.0" y="12" width="6" height="40" rx="3"/><rect x="132.0" y="18" width="6" height="28" rx="3"/><rect x="142.0" y="24" width="6" height="16" rx="3"/><rect x="152.0" y="28" width="6" height="8" rx="3"/><rect x="162.0" y="30" width="6" height="4" rx="3"/><rect x="172.0" y="14" width="6" height="36" rx="3"/><rect x="182.0" y="3" width="6" height="58" rx="3"/><rect x="192.0" y="8" width="6" height="48" rx="3"/><rect x="202.0" y="13" width="6" height="38" rx="3"/><rect x="212.0" y="19" width="6" height="26" rx="3"/><rect x="222.0" y="23" width="6" height="18" rx="3"/><rect x="232.0" y="26" width="6" height="12" rx="3"/><rect x="242.0" y="28" width="6" height="8" rx="3"/><rect x="252.0" y="30" width="6" height="4" rx="3"/></svg><h3>說一句</h3><p>錄一句短短的話，或唱一小段，最長 15 秒。</p></li>
+<li class="back"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="30" width="6" height="4" rx="3"/><rect x="12.0" y="28" width="6" height="8" rx="3"/><rect x="22.0" y="26" width="6" height="12" rx="3"/><rect x="32.0" y="23" width="6" height="18" rx="3"/><rect x="42.0" y="19" width="6" height="26" rx="3"/><rect x="52.0" y="13" width="6" height="38" rx="3"/><rect x="62.0" y="8" width="6" height="48" rx="3"/><rect x="72.0" y="3" width="6" height="58" rx="3"/><rect x="82.0" y="14" width="6" height="36" rx="3"/><rect x="92.0" y="30" width="6" height="4" rx="3"/><rect x="102.0" y="28" width="6" height="8" rx="3"/><rect x="112.0" y="24" width="6" height="16" rx="3"/><rect x="122.0" y="18" width="6" height="28" rx="3"/><rect x="132.0" y="12" width="6" height="40" rx="3"/><rect x="142.0" y="4" width="6" height="56" rx="3"/><rect x="152.0" y="10" width="6" height="44" rx="3"/><rect x="162.0" y="22" width="6" height="20" rx="3"/><rect x="172.0" y="29" width="6" height="6" rx="3"/><rect x="182.0" y="25" width="6" height="14" rx="3"/><rect x="192.0" y="21" width="6" height="22" rx="3"/><rect x="202.0" y="15" width="6" height="34" rx="3"/><rect x="212.0" y="9" width="6" height="46" rx="3"/><rect x="222.0" y="2" width="6" height="60" rx="3"/><rect x="232.0" y="6" width="6" height="52" rx="3"/><rect x="242.0" y="17" width="6" height="30" rx="3"/><rect x="252.0" y="27" width="6" height="10" rx="3"/></svg><h3>倒放</h3><p>聽它倒過來播放，想聽幾次都可以。</p></li>
+<li class="copy"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="29" width="6" height="6" rx="3"/><rect x="12.0" y="26.5" width="6" height="11" rx="3"/><rect x="22.0" y="24" width="6" height="16" rx="3"/><rect x="32.0" y="24.5" width="6" height="15" rx="3"/><rect x="42.0" y="16" width="6" height="32" rx="3"/><rect x="52.0" y="16.5" width="6" height="31" rx="3"/><rect x="62.0" y="5.5" width="6" height="53" rx="3"/><rect x="72.0" y="6" width="6" height="52" rx="3"/><rect x="82.0" y="19" width="6" height="26" rx="3"/><rect x="92.0" y="27.5" width="6" height="9" rx="3"/><rect x="102.0" y="26.5" width="6" height="11" rx="3"/><rect x="112.0" y="21" width="6" height="22" rx="3"/><rect x="122.0" y="20" width="6" height="24" rx="3"/><rect x="132.0" y="8" width="6" height="48" rx="3"/><rect x="142.0" y="2" width="6" height="60" rx="3"/><rect x="152.0" y="14.5" width="6" height="35" rx="3"/><rect x="162.0" y="25.5" width="6" height="13" rx="3"/><rect x="172.0" y="26.5" width="6" height="11" rx="3"/><rect x="182.0" y="23" width="6" height="18" rx="3"/><rect x="192.0" y="18" width="6" height="28" rx="3"/><rect x="202.0" y="17.5" width="6" height="29" rx="3"/><rect x="212.0" y="5.5" width="6" height="53" rx="3"/><rect x="222.0" y="1" width="6" height="62" rx="3"/><rect x="232.0" y="10" width="6" height="44" rx="3"/><rect x="242.0" y="20" width="6" height="24" rx="3"/><rect x="252.0" y="25.5" width="6" height="13" rx="3"/></svg><h3>模仿</h3><p>錄下你模仿倒放聲音的樣子。</p></li>
+<li class="reveal"><svg viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><rect x="2.0" y="25.5" width="6" height="13" rx="3"/><rect x="12.0" y="20" width="6" height="24" rx="3"/><rect x="22.0" y="10" width="6" height="44" rx="3"/><rect x="32.0" y="1" width="6" height="62" rx="3"/><rect x="42.0" y="5.5" width="6" height="53" rx="3"/><rect x="52.0" y="17.5" width="6" height="29" rx="3"/><rect x="62.0" y="18" width="6" height="28" rx="3"/><rect x="72.0" y="23" width="6" height="18" rx="3"/><rect x="82.0" y="26.5" width="6" height="11" rx="3"/><rect x="92.0" y="25.5" width="6" height="13" rx="3"/><rect x="102.0" y="14.5" width="6" height="35" rx="3"/><rect x="112.0" y="2" width="6" height="60" rx="3"/><rect x="122.0" y="8" width="6" height="48" rx="3"/><rect x="132.0" y="20" width="6" height="24" rx="3"/><rect x="142.0" y="21" width="6" height="22" rx="3"/><rect x="152.0" y="26.5" width="6" height="11" rx="3"/><rect x="162.0" y="27.5" width="6" height="9" rx="3"/><rect x="172.0" y="19" width="6" height="26" rx="3"/><rect x="182.0" y="6" width="6" height="52" rx="3"/><rect x="192.0" y="5.5" width="6" height="53" rx="3"/><rect x="202.0" y="16.5" width="6" height="31" rx="3"/><rect x="212.0" y="16" width="6" height="32" rx="3"/><rect x="222.0" y="24.5" width="6" height="15" rx="3"/><rect x="232.0" y="24" width="6" height="16" rx="3"/><rect x="242.0" y="26.5" width="6" height="11" rx="3"/><rect x="252.0" y="29" width="6" height="6" rx="3"/></svg><h3>揭曉</h3><p>你的模仿會倒回來正著播放。聽起來像你原本說的嗎？</p></li>
+</ol>
+</section>
+<section>
+<h2>模仿得更像的訣竅</h2>
+<ul class="list"><li>從短的開始。兩三個字詞比一整句簡單多了。</li><li>模仿聲音，不是模仿字詞。聽起來像亂碼才是對的。</li><li>先多聽幾次，跟著旋律走：哪裡升高、哪裡降低、哪裡停下。</li><li>開頭通常很輕，結尾很突然。倒放時，大部分的字詞會越來越大聲，然後戛然而止。</li></ul>
+</section>
+<section class="pair">
+<div><img class="shot" src="../shots/zh-party.jpg" width="506" height="1100" alt="2 到 8 人派對模式" loading="lazy">
+<h2>和朋友一起玩</h2>
+<p>派對模式適合 2 到 8 位玩家，只需要一支手機。一位玩家說出祕密題目，下一位聽倒放並模仿，接著大家一起聽模仿倒回來的聲音，猜猜原本說了什麼。猜對就能得分。第一場派對遊戲免費。</p></div>
+<div><img class="shot" src="../shots/zh-video.jpg" width="506" height="1100" alt="每一輪都能​做成影片" loading="lazy">
+<h2>把一輪遊戲做成影片</h2>
+<p>任何一輪都能分享成直式影片：你說的話、倒放的聲音，還有倒回來的模仿。影片在你的手機上製作，分享完全免費。</p></div>
+</section>
+<section>
+<h2>哪些免費，哪些屬於 Pro</h2>
+<div class="plans">
+<div><h3>免費</h3><ul class="list"><li>完整遊戲，想試幾次都行</li><li>20 句入門題目，也可以自己想一句</li><li>第一場派對遊戲</li><li>可以分享的影片和聲音</li><li>永遠沒有廣告</li></ul></div>
+<div><h3>Esrever Pro</h3><ul class="list"><li>第一場之後的每一場派對遊戲</li><li>全部題庫：繞口令、成語俗語、動物、美食和地點</li><li>變聲效果和播放速度</li><li>任何片段都能永久保留</li></ul></div>
+</div>
+<p class="meta">Pro 可以自由選購：一次買斷，或每週訂閱。App Store 會以你當地的貨幣顯示價格。</p>
+</section>
+<section>
+<h2>常見問題</h2>
+<div class="faq">
+<div><h3>什麼是倒放挑戰？</h3><p>英文叫做「reverse singing challenge」。你先錄下自己說話或唱歌，把它倒過來播放，再錄下自己模仿那段倒放的聲音。把你的模仿倒回來，聽起來應該要像原本的聲音。通常都不太像，好玩就在這裡。</p></div>
+<div><h3>iPhone 上有 App 可以玩嗎？</h3><p>有。Esrever 把整個挑戰放在同一個地方：錄音、倒轉、播放都幫你做好，不用自己剪輯。支援 iOS 或 iPadOS 16.4 以上版本的 iPhone 和 iPad。沒有 Android 版本。</p></div>
+<div><h3>要付費嗎？有廣告嗎？</h3><p>遊戲免費，想試幾次都行，而且所有人都不會看到廣告。Esrever Pro 可以自由選購，會增加更多派對遊戲、題庫和變聲效果。</p></div>
+<div><h3>可以用歌曲來玩嗎？</h3><p>你可以唱任何想唱的歌，每次最長 15 秒。Esrever 倒轉的是你用麥克風錄下的聲音，無法匯入歌曲、音訊檔或影片。</p></div>
+<div><h3>沒有網路也能玩嗎？</h3><p>可以。錄音、倒轉和播放都在你的裝置上完成。只有下載 App、分享，以及購買或回復 Pro 時才需要連線。</p></div>
+<div><h3>誰聽得到我的錄音？</h3><p>只有你，除非你分享出去。錄音會留在你的裝置上，不需要帳號，麥克風也只在錄音時使用。</p></div>
+<div><h3>適合小朋友玩嗎？</h3><p>App Store 的年齡分級是 4+。沒有廣告、不用帳號，也不會和陌生人聊天。購買都透過 Apple 進行，可以在「螢幕使用時間」中關閉。</p></div>
+</div>
+</section>
+<section class="get">
+<p><a class="button" href="https://apps.apple.com/app/id6837282823">下載 App</a></p>
+</section>
 </div></main>
 <footer><div class="wrap">
 <p class="langs"><a href=".././" lang="en">English</a><a href="../de/" lang="de">Deutsch</a><a href="../es/" lang="es">Español</a><a href="../fr/" lang="fr">Français</a><a href="../it/" lang="it">Italiano</a><a href="../nl/" lang="nl">Nederlands</a><a href="../pl/" lang="pl">Polski</a><a href="../pt/" lang="pt-BR">Português</a><a href="../sv/" lang="sv">Svenska</a><a href="../tr/" lang="tr">Türkçe</a><a href="../ja/" lang="ja">日本語</a><a href="../ko/" lang="ko">한국어</a><a href="../zh/" aria-current="true" lang="zh-Hant">繁體中文</a></p>
